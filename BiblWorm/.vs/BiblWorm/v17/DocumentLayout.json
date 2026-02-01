@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|c:\\users\\sanya\\desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\sharp\\biblworm\\biblworm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\biblworm\\bibl\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\bibl\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\biblworm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\biblworm\\bibl\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\bibl\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\biblworm\\bibl\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\bibl\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\biblworm\\bibl\\ipubs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\bibl\\ipubs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\biblworm\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{00438BC9-870C-4C31-93DA-4CF405D2CFE4}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 352,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Form1.resx",
+              "RelativeDocumentMoniker": "BiblWorm\\Form1.resx",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Form1.resx",
+              "RelativeToolTip": "BiblWorm\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-01T12:30:14.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Form1.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Form1.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Form1.cs",
+              "RelativeToolTip": "BiblWorm\\Form1.cs",
+              "ViewState": "AgIAAHIBAAAAAAAAAIA6wC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T12:20:52.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Bibl\\Magazine.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Bibl\\Magazine.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Bibl\\Magazine.cs",
+              "RelativeToolTip": "BiblWorm\\Bibl\\Magazine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:56:43.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Bibl\\Item.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Bibl\\Item.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Bibl\\Item.cs",
+              "RelativeToolTip": "BiblWorm\\Bibl\\Item.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAywD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:56:22.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPubs.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Bibl\\IPubs.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Bibl\\IPubs.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Bibl\\IPubs.cs",
+              "RelativeToolTip": "BiblWorm\\Bibl\\IPubs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:55:57.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Items.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Bibl\\Items.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Bibl\\Items.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Bibl\\Items.cs",
+              "RelativeToolTip": "BiblWorm\\Bibl\\Items.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:55:33.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Form1.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Form1.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F c#\\Sharp\\BiblWorm\\BiblWorm\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BiblWorm\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:53:32.949Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
